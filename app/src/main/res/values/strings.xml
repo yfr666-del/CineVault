@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineVault</string>
+    <string name="search_hint">输入电影名称…</string>
+    <string name="search_tab">搜索</string>
+    <string name="favorites_tab">收藏</string>
+    <string name="history_tab">记录</string>
+    <string name="no_results">没有找到相关电影</string>
+    <string name="error_network">网络请求失败，请检查网络连接</string>
+    <string name="add_favorite">收藏</string>
+    <string name="remove_favorite">取消收藏</string>
+</resources>

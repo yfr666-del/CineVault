@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6C63FF</color>
+    <color name="accent_cyan">#FF00D9FF</color>
+    <color name="gold">#FFFFD700</color>
+    <color name="primary_dark">#FF0A0B1E</color>
+    <color name="rose">#FFE94560</color>
+    <string name="add_favorite">收藏</string>
+    <string name="app_name">CineVault</string>
+    <string name="error_network">网络请求失败，请检查网络连接</string>
+    <string name="favorites_tab">收藏</string>
+    <string name="history_tab">记录</string>
+    <string name="no_results">没有找到相关电影</string>
+    <string name="remove_favorite">取消收藏</string>
+    <string name="search_hint">输入电影名称…</string>
+    <string name="search_tab">搜索</string>
+    <style name="Theme.CineVault" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+</resources>

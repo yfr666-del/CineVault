@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color accent_cyan
+color gold
+color primary_dark
+color rose
+string add_favorite
+string app_name
+string error_network
+string favorites_tab
+string history_tab
+string no_results
+string remove_favorite
+string search_hint
+string search_tab
+style Theme.CineVault

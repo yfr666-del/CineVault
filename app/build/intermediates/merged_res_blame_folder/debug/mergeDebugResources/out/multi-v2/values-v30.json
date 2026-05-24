@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.cinevault.app-mergeDebugResources-55:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\21511\\.gradle\\caches\\9.3.1\\transforms\\e3090d52dc1b1c1de5b379bbf40f79c4\\workspace\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
